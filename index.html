@@ -1,0 +1,2293 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Abu Haider | Strategic Finance & Investment Banking Portfolio</title>
+<meta name="description" content="Abu Haider is a Strategic Finance and Investment Banking professional specializing in financial modeling, valuation, fundraising, M&A, FP&A and investor-ready finance solutions."/>
+<meta name="author" content="Abu Haider"/>
+<meta name="robots" content="index, follow"/>
+<meta name="theme-color" content="#050505"/>
+<link rel="canonical" href="https://abuhaider.com/"/>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23050505'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%2350f28a' stroke-width='3'/%3E%3Ctext x='32' y='40' font-size='22' font-family='Arial, sans-serif' font-weight='700' text-anchor='middle' fill='%2350f28a'%3EAH%3C/text%3E%3C/svg%3E"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Abu Haider | Strategic Finance & Investment Banking Portfolio"/>
+<meta property="og:description" content="Investor-ready financial modeling, valuation, fundraising, M&A, FP&A and strategic finance portfolio by Abu Haider."/>
+<meta property="og:url" content="https://abuhaider.com/"/>
+<meta property="og:image" content="https://abuhaider.com/abu-haider-og-image.png"/>
+<meta property="og:image:alt" content="Abu Haider Strategic Finance Portfolio"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Abu Haider | Strategic Finance & Investment Banking Portfolio"/>
+<meta name="twitter:description" content="Financial modeling, valuation, fundraising, M&A, FP&A and strategic finance portfolio."/>
+<meta name="twitter:image" content="https://abuhaider.com/abu-haider-og-image.png"/>
+<style>
+    :root{
+      --bg:#050505;
+      --bg2:#090909;
+      --card:#111111;
+      --card2:#171717;
+      --text:#f7f7f7;
+      --muted:#a9a9a9;
+      --muted2:#d5d5d5;
+      --line:rgba(255,255,255,.10);
+      --green:#50f28a;
+      --green2:#23db6c;
+      --blue:#4da3ff;
+      --radius:24px;
+      --shadow:0 30px 90px rgba(0,0,0,.50);
+      --max:1480px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+
+    body{
+      font-family:
+        "Satoshi",
+        "General Sans",
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      background:
+        radial-gradient(circle at 78% 8%, rgba(80,242,138,.10), transparent 24%),
+        radial-gradient(circle at 14% 44%, rgba(77,163,255,.075), transparent 31%),
+        linear-gradient(180deg,var(--bg) 0%,var(--bg2) 48%,var(--bg) 100%);
+      color:var(--text);
+      overflow-x:hidden;
+      font-weight:500;
+    }
+
+    a{color:inherit;text-decoration:none}
+
+    .noise{
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      opacity:.052;
+      z-index:0;
+      background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    .aurora{
+      position:fixed;
+      width:620px;
+      height:620px;
+      border-radius:50%;
+      right:-230px;
+      top:50px;
+      background:radial-gradient(circle,rgba(80,242,138,.12),transparent 62%);
+      filter:blur(12px);
+      pointer-events:none;
+      z-index:0;
+      animation:floatGlow 12s ease-in-out infinite alternate;
+    }
+
+    .layout{
+      position:relative;
+      z-index:1;
+      max-width:var(--max);
+      margin:0 auto;
+      padding:58px 5vw 0;
+      display:grid;
+      grid-template-columns:360px minmax(0,1fr);
+      gap:80px;
+    }
+
+    .sidebar{
+      position:sticky;
+      top:42px;
+      height:max-content;
+    }
+
+    .profile-card{
+      background:linear-gradient(180deg,rgba(255,255,255,.073),rgba(255,255,255,.032));
+      border:1px solid var(--line);
+      border-radius:32px;
+      padding:18px;
+      box-shadow:var(--shadow);
+      backdrop-filter:blur(22px);
+      animation:fadeUp .75s ease both;
+    }
+
+    .photo-wrap{
+      height:306px;
+      border-radius:24px;
+      overflow:hidden;
+      background:linear-gradient(180deg,#2d2d2d,#111);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border:1px solid rgba(255,255,255,.09);
+      position:relative;
+    }
+
+    .photo-wrap:after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.42));
+      pointer-events:none;
+    }
+
+    .avatar-placeholder{
+      width:155px;
+      height:155px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      font-size:54px;
+      font-weight:700;
+      letter-spacing:-2px;
+      color:#06150b;
+      background:linear-gradient(135deg,var(--green),#d4ffe0);
+      box-shadow:0 0 0 14px rgba(80,242,138,.08);
+    }
+
+    .photo{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:center center;
+      filter:saturate(1.02) contrast(1.04);
+      transform:scale(1);
+      transition:transform .55s ease, filter .55s ease;
+    }
+
+    .photo-wrap:hover .photo{
+      transform:scale(1.025);
+      filter:saturate(1.05) contrast(1.06);
+    }
+
+    .status{
+      margin:23px auto 19px;
+      width:max-content;
+      max-width:calc(100% - 16px);
+      padding:11px 16px;
+      border-radius:12px;
+      background:#161616;
+      border:1px solid rgba(255,255,255,.1);
+      color:#ededed;
+      font-weight:600;
+      font-size:14px;
+      display:flex;
+      gap:10px;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+    }
+
+    .status-rotator{
+      position:relative;
+      display:block;
+      min-width:248px;
+      height:20px;
+      overflow:hidden;
+      text-align:left;
+      white-space:nowrap;
+      perspective:900px;
+    }
+
+    .status-text{
+      display:block;
+      transform-origin:50% 50%;
+      backface-visibility:hidden;
+      transform:rotateX(0deg) translateY(0);
+      opacity:1;
+    }
+
+    .status-text.flip-out{
+      animation:statusFlipOut .34s ease forwards;
+    }
+
+    .status-text.flip-in{
+      animation:statusFlipIn .42s ease forwards;
+    }
+
+    @keyframes statusFlipOut{
+      from{opacity:1;transform:rotateX(0deg) translateY(0)}
+      to{opacity:0;transform:rotateX(78deg) translateY(-8px)}
+    }
+
+    @keyframes statusFlipIn{
+      from{opacity:0;transform:rotateX(-78deg) translateY(8px)}
+      to{opacity:1;transform:rotateX(0deg) translateY(0)}
+    }
+
+    .dot{
+      width:10px;
+      height:10px;
+      background:var(--green);
+      border-radius:50%;
+      box-shadow:0 0 15px var(--green);
+    }
+
+    .profile-card h2{
+      text-align:center;
+      font-size:28px;
+      letter-spacing:-.5px;
+      margin-bottom:7px;
+      font-weight:650;
+    }
+
+    .profile-card p{
+      text-align:center;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.62;
+      font-weight:500;
+    }
+
+    .socials{
+      display:flex;
+      justify-content:center;
+      gap:10px;
+      margin:22px 0;
+    }
+
+    .icon{
+      width:42px;
+      height:42px;
+      border-radius:12px;
+      display:grid;
+      place-items:center;
+      background:#141414;
+      border:1px solid rgba(255,255,255,.12);
+      color:#f1f1f1;
+      font-weight:650;
+      font-size:15px;
+      transition:.25s ease;
+      position:relative;
+      overflow:visible;
+    }
+
+    .icon svg{
+      width:23px;
+      height:23px;
+      stroke:currentColor;
+      fill:none;
+      stroke-width:2;
+      stroke-linecap:round;
+      stroke-linejoin:round;
+    }
+
+    .icon[data-label]::after{
+      content:attr(data-label);
+      position:absolute;
+      left:50%;
+      bottom:calc(100% + 9px);
+      transform:translateX(-50%) translateY(6px);
+      background:#202020;
+      border:1px solid rgba(255,255,255,.12);
+      color:#f2f2f2;
+      padding:6px 9px;
+      border-radius:8px;
+      font-size:12px;
+      line-height:1;
+      font-weight:600;
+      white-space:nowrap;
+      opacity:0;
+      pointer-events:none;
+      transition:.2s ease;
+      box-shadow:0 12px 30px rgba(0,0,0,.35);
+      z-index:5;
+    }
+
+    .icon[data-label]:hover::after{
+      opacity:1;
+      transform:translateX(-50%) translateY(0);
+    }
+
+    .icon:hover{
+      transform:translateY(-3px);
+      border-color:rgba(80,242,138,.55);
+      color:var(--green);
+      background:#181818;
+      box-shadow:0 12px 34px rgba(80,242,138,.10);
+    }
+
+
+    .side-buttons{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:10px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      border-radius:12px;
+      padding:14px 15px;
+      font-weight:600;
+      border:1px solid rgba(255,255,255,.1);
+      transition:.25s ease;
+      cursor:pointer;
+      font-size:14px;
+      will-change:transform;
+    }
+
+    .btn.dark{background:#1b1b1b;color:#ededed}
+    .btn.green{background:linear-gradient(135deg,var(--green),#30dd73);color:#06150b}
+
+    .btn:hover{
+      transform:translateY(-2px) scale(1.015);
+      filter:brightness(1.07);
+    }
+
+    .btn:disabled{
+      opacity:.72;
+      cursor:not-allowed;
+      transform:none;
+    }
+
+    .main{padding-top:72px}
+    .hero{margin-bottom:152px}
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      font-size:13px;
+      font-weight:600;
+      letter-spacing:.55px;
+      color:#d8d8d8;
+      margin-bottom:26px;
+      background:rgba(255,255,255,.045);
+      border:1px solid rgba(255,255,255,.08);
+      padding:10px 14px;
+      border-radius:999px;
+    }
+
+    .hero h1{
+      max-width:1120px;
+      font-size:clamp(40px,5.2vw,72px);
+      line-height:1.06;
+      letter-spacing:-2.35px;
+      margin-bottom:30px;
+      font-weight:700;
+    }
+
+    .typing-line{
+      display:block;
+      white-space:nowrap;
+      min-height:1.12em;
+      max-width:100%;
+    }
+
+    .green-text{
+      color:var(--green);
+      text-shadow:0 0 22px rgba(80,242,138,.20);
+      white-space:nowrap;
+      font-weight:500;
+    }
+
+    .cursor{
+      display:inline-block;
+      width:4px;
+      height:.86em;
+      background:var(--green);
+      margin-left:6px;
+      animation:blink 1s infinite;
+      vertical-align:-6px;
+    }
+
+    .hero-copy{
+      max-width:930px;
+      color:#d5d5d5;
+      font-size:17.5px;
+      line-height:1.75;
+      font-weight:500;
+      margin-bottom:48px;
+    }
+
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:24px;
+      max-width:950px;
+    }
+
+    .stat{
+      padding:26px 18px;
+      border-radius:18px;
+      background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025));
+      border:1px solid rgba(255,255,255,.09);
+      text-align:center;
+      transition:.25s ease;
+      min-height:120px;
+    }
+
+    .stat:hover{
+      transform:translateY(-4px);
+      border-color:rgba(80,242,138,.25);
+    }
+
+    .stat strong{
+      font-size:34px;
+      display:block;
+      letter-spacing:-.8px;
+      font-weight:700;
+    }
+
+    .stat span{
+      display:block;
+      color:var(--muted);
+      font-weight:500;
+      margin-top:10px;
+      font-size:13.5px;
+      line-height:1.36;
+    }
+
+    section{
+      margin-bottom:150px;
+      scroll-margin-top:42px;
+    }
+
+    .section-head{margin-bottom:36px}
+
+    .label{
+      color:var(--green);
+      font-weight:700;
+      font-size:12.5px;
+      text-transform:uppercase;
+      letter-spacing:1.35px;
+      margin-bottom:16px;
+    }
+
+    .section-title{
+      font-size:clamp(28px,3.1vw,40px);
+      line-height:1.2;
+      letter-spacing:-1.05px;
+      margin-bottom:16px;
+      font-weight:600;
+      max-width:900px;
+    }
+
+    .section-copy{
+      color:#bdbdbd;
+      font-size:16px;
+      line-height:1.75;
+      max-width:780px;
+      font-weight:500;
+    }
+
+    .about-copy-second{
+      margin-top:16px;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+    }
+
+    .service{
+      background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025));
+      border:1px solid rgba(255,255,255,.09);
+      border-radius:18px;
+      padding:25px;
+      min-height:225px;
+      transition:.25s ease;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .service:before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:radial-gradient(circle at 88% 0%,rgba(80,242,138,.10),transparent 32%);
+      opacity:0;
+      transition:.25s ease;
+    }
+
+    .service:hover{
+      transform:translateY(-4px);
+      border-color:rgba(80,242,138,.28);
+    }
+
+    .service:hover:before{opacity:1}
+
+    .service .num{
+      color:#6f6f6f;
+      font-weight:600;
+      margin-bottom:38px;
+      position:relative;
+    }
+
+    .service h3{
+      font-size:21px;
+      margin-bottom:11px;
+      letter-spacing:-.35px;
+      position:relative;
+      font-weight:600;
+    }
+
+    .service p{
+      color:#bfbfbf;
+      line-height:1.67;
+      font-size:14.5px;
+      font-weight:500;
+      position:relative;
+    }
+
+    .portfolio-section-note{
+      color:#a7a7a7;
+      font-size:14.5px;
+      font-weight:500;
+      margin-top:6px;
+    }
+
+    .model-category{
+      margin-top:56px;
+      animation:categoryIn .55s ease both;
+    }
+
+    .model-category:first-of-type{
+      margin-top:34px;
+    }
+
+    .model-category.hidden-category{
+      display:none;
+    }
+
+    .category-label{
+      color:#8e8e8e;
+      font-size:12px;
+      letter-spacing:1.35px;
+      text-transform:uppercase;
+      font-weight:700;
+      margin:0 0 18px;
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .category-label:after{
+      content:"";
+      height:1px;
+      flex:1;
+      background:linear-gradient(90deg,rgba(255,255,255,.14),transparent);
+    }
+
+    .portfolio-grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:18px;
+    }
+
+    .model-card{
+      background:#101010;
+      border:1px solid rgba(80,242,138,.23);
+      border-radius:18px;
+      overflow:hidden;
+      transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease;
+      position:relative;
+      min-height:0;
+      display:flex;
+      flex-direction:column;
+    }
+
+    .model-card:before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(135deg,rgba(80,242,138,.055),transparent 45%,rgba(77,163,255,.035));
+      opacity:0;
+      transition:.28s ease;
+      pointer-events:none;
+    }
+
+    .model-card:hover{
+      transform:translateY(-5px);
+      border-color:rgba(80,242,138,.42);
+      box-shadow:0 24px 70px rgba(0,0,0,.36);
+      background:#111111;
+    }
+
+    .model-card:hover:before{opacity:1}
+
+    .model-top{
+      min-height:178px;
+      padding:24px 24px 22px;
+      background:
+        linear-gradient(135deg,rgba(27,58,39,.92) 0%,rgba(20,42,40,.96) 46%,rgba(14,27,30,.98) 100%);
+      border-bottom:1px solid rgba(255,255,255,.075);
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .model-top:before{
+      content:"";
+      position:absolute;
+      left:0;
+      top:0;
+      width:100%;
+      height:1px;
+      background:linear-gradient(90deg,rgba(80,242,138,.55),rgba(255,255,255,.10),transparent);
+      opacity:.78;
+    }
+
+    .model-top:after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        radial-gradient(circle at 82% 18%,rgba(80,242,138,.10),transparent 28%),
+        linear-gradient(180deg,rgba(255,255,255,.025),transparent 52%);
+      opacity:.58;
+      pointer-events:none;
+    }
+
+    .model-title{
+      font-size:clamp(24px,2.1vw,31px);
+      line-height:1.08;
+      letter-spacing:-.85px;
+      font-weight:700;
+      max-width:96%;
+      position:relative;
+      z-index:1;
+      margin-bottom:16px;
+    }
+
+    .model-tags{
+      position:relative;
+      z-index:1;
+      color:#bcbcbc;
+      font-size:13.5px;
+      line-height:1.35;
+      font-weight:650;
+      letter-spacing:.02em;
+    }
+
+    .tag-sep{
+      display:inline-block;
+      color:rgba(80,242,138,.78);
+      font-size:18px;
+      line-height:0;
+      margin:0 7px;
+      vertical-align:-1px;
+      text-shadow:0 0 14px rgba(80,242,138,.18);
+    }
+
+    .model-bottom{
+      padding:20px 20px 20px;
+      position:relative;
+      z-index:1;
+      flex:1;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      background:#101010;
+    }
+
+    .model-desc{
+      color:#c9c9c9;
+      font-size:14.3px;
+      line-height:1.58;
+      font-weight:500;
+      min-height:45px;
+      margin-bottom:16px;
+    }
+
+    .model-actions{
+      display:flex;
+      gap:9px;
+      flex-wrap:wrap;
+      margin-top:auto;
+    }
+
+    .model-actions .btn{
+      padding:10px 12px;
+      min-width:116px;
+      flex:1 1 116px;
+      border-radius:10px;
+      font-size:13px;
+      letter-spacing:.01em;
+    }
+
+    .model-overview{
+      background:rgba(255,255,255,.055);
+      color:#f2f2f2;
+      border:1px solid rgba(255,255,255,.14);
+      box-shadow:none;
+      backdrop-filter:blur(12px);
+    }
+
+    .model-overview:hover{
+      background:rgba(255,255,255,.10);
+      color:#ffffff;
+      border-color:rgba(255,255,255,.28);
+      box-shadow:0 14px 34px rgba(0,0,0,.22);
+    }
+
+    .model-preview{
+      background:rgba(80,242,138,.10);
+      color:#eafff1;
+      border:1px solid rgba(80,242,138,.32);
+      box-shadow:none;
+      backdrop-filter:blur(12px);
+    }
+
+    .model-preview:hover{
+      background:linear-gradient(135deg,var(--green),#30dd73);
+      color:#06150b;
+      border-color:rgba(80,242,138,.86);
+      box-shadow:0 14px 34px rgba(80,242,138,.16);
+    }
+
+    .load-more-wrap{
+      margin-top:34px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .load-more-btn{
+      background:rgba(80,242,138,.105);
+      color:#eafff1;
+      border:1px solid rgba(80,242,138,.34);
+      box-shadow:none;
+      min-width:190px;
+      backdrop-filter:blur(12px);
+    }
+
+    .load-more-btn:hover{
+      background:linear-gradient(135deg,rgba(80,242,138,.96),rgba(48,221,115,.96));
+      color:#06150b;
+      border-color:rgba(80,242,138,.86);
+      box-shadow:0 14px 35px rgba(80,242,138,.15);
+    }
+
+    .load-more-btn.hidden{
+      display:none;
+    }
+
+    .chips{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+
+    .chip{
+      border:1px solid rgba(255,255,255,.1);
+      background:#111;
+      border-radius:999px;
+      padding:12px 16px;
+      color:#e4e4e4;
+      font-weight:500;
+      font-size:14px;
+      transition:.25s ease;
+    }
+
+    .chip:hover{
+      border-color:rgba(80,242,138,.3);
+      color:var(--green);
+      transform:translateY(-2px);
+    }
+
+    .process{display:grid;gap:13px}
+
+    .step{
+      display:grid;
+      grid-template-columns:70px 1fr;
+      gap:18px;
+      align-items:start;
+      background:linear-gradient(180deg,rgba(255,255,255,.052),rgba(255,255,255,.024));
+      border:1px solid rgba(255,255,255,.09);
+      border-radius:16px;
+      padding:20px;
+      transition:.25s ease;
+    }
+
+    .step:hover{
+      transform:translateY(-3px);
+      border-color:rgba(80,242,138,.22);
+    }
+
+    .step-number{
+      width:52px;
+      height:52px;
+      border-radius:14px;
+      background:linear-gradient(135deg,var(--green),#2dde73);
+      color:#06150b;
+      display:grid;
+      place-items:center;
+      font-weight:700;
+    }
+
+    .step h3{
+      font-size:19px;
+      margin-bottom:7px;
+      font-weight:600;
+    }
+
+    .step p{
+      color:#bcbcbc;
+      line-height:1.64;
+      font-weight:500;
+      font-size:14.5px;
+    }
+
+    .cred-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:15px;
+    }
+
+    .cred{
+      background:#111;
+      border:1px solid rgba(255,255,255,.09);
+      border-radius:16px;
+      padding:22px;
+      min-height:118px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      transition:.25s ease;
+    }
+
+    .cred:hover{
+      transform:translateY(-3px);
+      border-color:rgba(80,242,138,.22);
+    }
+
+    .cred h3{
+      font-size:21px;
+      line-height:1.32;
+      margin-bottom:0;
+      font-weight:650;
+      letter-spacing:-.25px;
+    }
+
+    .cred p{
+      display:none;
+    }
+
+    .credential-note{
+      margin-top:22px;
+      color:#a7a7a7;
+      font-size:14px;
+      line-height:1.65;
+      font-weight:500;
+      max-width:760px;
+    }
+
+    .contact-wrap{
+      background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025));
+      border:1px solid rgba(255,255,255,.09);
+      border-radius:24px;
+      padding:28px;
+      display:grid;
+      grid-template-columns:.9fr 1.1fr;
+      gap:22px;
+    }
+
+    .contact-card{
+      background:#101010;
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:14px;
+      padding:18px;
+      margin-bottom:12px;
+    }
+
+    .contact-card span{
+      display:block;
+      color:#9e9e9e;
+      font-size:13px;
+      margin-bottom:7px;
+      font-weight:500;
+    }
+
+    .contact-card strong{font-size:15px;font-weight:600}
+    form{display:grid;gap:12px}
+
+    input,textarea{
+      width:100%;
+      background:#111;
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:11px;
+      color:#fff;
+      padding:15px;
+      font:inherit;
+      outline:none;
+      font-weight:500;
+    }
+
+    textarea{min-height:128px;resize:vertical}
+    input:focus,textarea:focus{border-color:rgba(80,242,138,.62)}
+
+    /* ---------- V23: Dark Autofill Fix ---------- */
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus,
+    textarea:-webkit-autofill,
+    textarea:-webkit-autofill:hover,
+    textarea:-webkit-autofill:focus{
+      -webkit-text-fill-color:#ffffff !important;
+      caret-color:#ffffff;
+      -webkit-box-shadow:0 0 0 1000px #111111 inset !important;
+      box-shadow:0 0 0 1000px #111111 inset !important;
+      border:1px solid rgba(255,255,255,.12) !important;
+      transition:background-color 999999s ease-in-out 0s;
+    }
+
+    input::selection,
+    textarea::selection{
+      background:rgba(80,242,138,.35);
+      color:#ffffff;
+    }
+
+    .form-status{
+      min-height:22px;
+      color:#bfbfbf;
+      font-size:13px;
+      line-height:1.5;
+      text-align:center;
+      margin-top:2px;
+    }
+
+    .form-status.success{color:var(--green)}
+    .form-status.error{color:#ff8f8f}
+
+    footer{
+      border-top:1px solid rgba(255,255,255,.08);
+      padding:30px 0 18px;
+      color:#8c8c8c;
+      text-align:center;
+      font-size:13px;
+      font-weight:500;
+      margin-top:0;
+    }
+
+    .footer-inner{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:12px;
+    }
+
+    .footer-name{
+      color:#f2f2f2;
+      font-size:18px;
+      font-weight:650;
+      letter-spacing:-.2px;
+    }
+
+    .footer-line{
+      color:#a6a6a6;
+      font-size:13.5px;
+    }
+
+    .footer-links{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:18px;
+      margin-top:2px;
+    }
+
+    .footer-links a, .footer-links button{
+      color:#dcdcdc;
+      background:none;
+      border:0;
+      font:inherit;
+      cursor:pointer;
+      transition:.22s ease;
+    }
+
+    .footer-links a:hover, .footer-links button:hover{
+      color:var(--green);
+      transform:translateY(-1px);
+    }
+
+    .copyright{
+      margin-top:8px;
+      color:#7f7f7f;
+      font-size:12.5px;
+    }
+
+    .email-modal{
+      position:fixed;
+      inset:0;
+      background:rgba(0,0,0,.72);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      z-index:30;
+      padding:22px;
+      backdrop-filter:blur(10px);
+    }
+
+    .email-modal.open{display:flex}
+
+    .email-box{
+      width:min(430px,94vw);
+      background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.032));
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:24px;
+      padding:26px;
+      box-shadow:var(--shadow);
+      text-align:center;
+      animation:modalIn .25s ease both;
+    }
+
+    .email-box h3{
+      font-size:22px;
+      font-weight:650;
+      margin-bottom:18px;
+    }
+
+    .email-address{
+      background:#101010;
+      border:1px solid rgba(80,242,138,.22);
+      color:#f2fff6;
+      border-radius:14px;
+      padding:13px 12px 13px 16px;
+      font-weight:650;
+      margin-bottom:18px;
+      word-break:break-all;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      text-align:left;
+    }
+
+    .copy-icon{
+      width:35px;
+      height:35px;
+      border-radius:10px;
+      border:1px solid rgba(255,255,255,.10);
+      background:rgba(255,255,255,.06);
+      color:#f2fff6;
+      display:grid;
+      place-items:center;
+      cursor:pointer;
+      transition:.22s ease;
+      flex:0 0 auto;
+    }
+
+    .copy-icon svg{
+      width:18px;
+      height:18px;
+      stroke:currentColor;
+      fill:none;
+      stroke-width:2;
+      stroke-linecap:round;
+      stroke-linejoin:round;
+    }
+
+    .copy-icon:hover{
+      color:var(--green);
+      border-color:rgba(80,242,138,.36);
+      background:rgba(80,242,138,.10);
+      transform:translateY(-1px);
+    }
+
+    .copy-icon.copied{
+      color:#06150b;
+      background:linear-gradient(135deg,var(--green),#30dd73);
+      border-color:rgba(80,242,138,.82);
+    }
+
+    .email-close{
+      margin-top:2px;
+      color:#a9a9a9;
+      background:none;
+      border:0;
+      cursor:pointer;
+      font:inherit;
+      transition:.2s ease;
+    }
+
+    .email-close:hover{color:#fff}
+
+    .scroll-top{
+      position:fixed;
+      right:24px;
+      bottom:24px;
+      width:46px;
+      height:46px;
+      border-radius:50%;
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(17,17,17,.72);
+      color:#f3f3f3;
+      display:grid;
+      place-items:center;
+      cursor:pointer;
+      z-index:18;
+      opacity:0;
+      visibility:hidden;
+      transform:translateY(14px);
+      transition:.25s ease;
+      backdrop-filter:blur(14px);
+      box-shadow:0 18px 44px rgba(0,0,0,.30);
+    }
+
+    .scroll-top.visible{
+      opacity:1;
+      visibility:visible;
+      transform:translateY(0);
+    }
+
+    .scroll-top:hover{
+      color:var(--green);
+      border-color:rgba(80,242,138,.48);
+      box-shadow:0 18px 44px rgba(80,242,138,.12);
+      transform:translateY(-3px);
+    }
+
+    .scroll-top svg{
+      width:18px;
+      height:18px;
+      stroke:currentColor;
+      fill:none;
+      stroke-width:2.3;
+      stroke-linecap:round;
+      stroke-linejoin:round;
+    }
+
+    #contact{margin-bottom:118px}
+
+    .modal{
+      position:fixed;
+      inset:0;
+      background:rgba(0,0,0,.78);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      z-index:20;
+      padding:24px;
+    }
+
+    .modal.open{display:flex}
+
+    .modal-box{
+      width:min(900px,95vw);
+      background:#0f0f0f;
+      border:1px solid rgba(255,255,255,.13);
+      border-radius:24px;
+      padding:28px;
+      box-shadow:var(--shadow);
+      animation:modalIn .25s ease both;
+    }
+
+    .modal-top{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:18px;
+      gap:18px;
+    }
+
+    .modal-top h2{
+      font-size:28px;
+      font-weight:600;
+    }
+
+    .close{
+      background:#202020;
+      border:0;
+      color:#fff;
+      border-radius:50%;
+      width:40px;
+      height:40px;
+      font-size:24px;
+      cursor:pointer;
+    }
+
+    .preview-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:12px;
+      margin:20px 0;
+    }
+
+    .preview{
+      height:126px;
+      border-radius:13px;
+      background:linear-gradient(135deg,#1d1d1d,#0b0b0b);
+      border:1px solid rgba(255,255,255,.09);
+      display:grid;
+      place-items:center;
+      color:#8f8f8f;
+      font-weight:600;
+    }
+
+    .modal-actions{display:flex;gap:10px;flex-wrap:wrap}
+
+    .reveal{
+      opacity:.001;
+      transform:translateY(22px);
+      transition:opacity .75s ease, transform .75s ease;
+    }
+
+    .reveal.visible{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    @keyframes blink{50%{opacity:0}}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes floatGlow{from{transform:translateY(0)}to{transform:translateY(44px)}}
+    @keyframes modalIn{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+    @keyframes categoryIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+
+
+    /* Production polish: subtle micro-interactions, accessibility and mobile stability */
+    .profile-card,
+    .service,
+    .model-card,
+    .step,
+    .cred,
+    .chip,
+    .stat,
+    .contact-card{
+      will-change:transform;
+    }
+
+    .model-card{
+      transform:translateY(0);
+    }
+
+    .model-card:after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg,transparent 0%,rgba(255,255,255,.035) 35%,transparent 70%);
+      opacity:0;
+      transform:translateX(-35%);
+      transition:opacity .28s ease, transform .55s ease;
+      pointer-events:none;
+    }
+
+    .model-card:hover:after{
+      opacity:1;
+      transform:translateX(35%);
+    }
+
+    .service, .step, .cred, .stat, .chip, .contact-card{
+      transition:transform .25s ease, border-color .25s ease, background .25s ease, box-shadow .25s ease;
+    }
+
+    .contact-card:hover{
+      transform:translateY(-2px);
+      border-color:rgba(80,242,138,.20);
+      box-shadow:0 18px 45px rgba(0,0,0,.18);
+    }
+
+    .btn:focus-visible,
+    .icon:focus-visible,
+    .footer-links a:focus-visible,
+    .footer-links button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    .copy-icon:focus-visible,
+    .email-close:focus-visible,
+    .scroll-top:focus-visible{
+      outline:2px solid rgba(80,242,138,.72);
+      outline-offset:3px;
+    }
+
+    .reveal{
+      will-change:opacity, transform;
+    }
+
+    @media(prefers-reduced-motion:reduce){
+      *, *::before, *::after{
+        animation-duration:.001ms !important;
+        animation-iteration-count:1 !important;
+        scroll-behavior:auto !important;
+        transition-duration:.001ms !important;
+      }
+      .reveal{opacity:1;transform:none}
+    }
+
+    @media(max-width:1180px){
+      .hero h1{font-size:clamp(38px,5.2vw,64px)}
+    }
+
+    @media(max-width:1080px){
+      .layout{
+        grid-template-columns:1fr;
+        gap:24px;
+        padding-top:24px;
+      }
+      .sidebar{
+        position:relative;
+        top:0;
+        max-width:430px;
+        width:100%;
+        margin:0 auto;
+      }
+      .main{padding-top:28px}
+      .hero{margin-bottom:120px}
+      section{margin-bottom:122px}
+      .stats{grid-template-columns:repeat(2,1fr)}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .contact-wrap{grid-template-columns:1fr}
+      .typing-line{white-space:normal}
+      .green-text{white-space:normal}
+    }
+
+    @media(max-width:680px){
+      .hero h1{
+        font-size:38px;
+        letter-spacing:-1.2px;
+      }
+      .hero-copy{font-size:16px}
+      .stats,.services,.portfolio-grid,.cred-grid{grid-template-columns:1fr}
+      .step{grid-template-columns:1fr}
+      .photo-wrap{height:280px}
+      .preview-grid{grid-template-columns:1fr}
+      .section-title{font-size:30px}
+      .model-top{min-height:170px;padding:22px}
+      .model-title{font-size:25px}
+      .footer-links{gap:14px}
+      footer{margin-top:0}
+      #contact{margin-bottom:90px}
+      .scroll-top{right:16px;bottom:16px}
+    }
+
+    @media(max-width:520px){
+      .layout{
+        padding-left:18px;
+        padding-right:18px;
+      }
+
+      .profile-card{
+        border-radius:26px;
+        padding:14px;
+      }
+
+      .photo-wrap{height:250px}
+
+      .status{
+        width:100%;
+        padding:10px 12px;
+        font-size:13px;
+      }
+
+      .status-rotator{
+        min-width:0;
+        width:100%;
+      }
+
+      .socials{gap:9px}
+
+      .icon{
+        width:44px;
+        height:44px;
+      }
+
+      .side-buttons{
+        grid-template-columns:1fr;
+      }
+
+      .main{padding-top:22px}
+      .hero{margin-bottom:96px}
+      section{margin-bottom:100px}
+
+      .hero h1{
+        font-size:34px;
+        line-height:1.12;
+      }
+
+      .stats{gap:14px}
+      .stat{padding:22px 16px;min-height:108px}
+
+      .service, .model-bottom, .cred, .step, .contact-wrap{
+        padding:20px;
+      }
+
+      .model-actions .btn{
+        min-height:44px;
+      }
+
+      .chips{gap:10px}
+      .chip{padding:11px 14px}
+
+      .contact-wrap{
+        border-radius:20px;
+      }
+
+      input, textarea{
+        font-size:16px;
+      }
+
+      .footer-line{
+        max-width:280px;
+        line-height:1.55;
+      }
+    }
+
+  </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Abu Haider",
+  "url": "https://abuhaider.com/",
+  "email": "mailto:abuhaider27@gmail.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/abuhaider/"
+  ],
+  "jobTitle": "Strategic Finance and Investment Banking Professional",
+  "knowsAbout": [
+    "Strategic Finance",
+    "Investment Banking",
+    "Financial Modeling",
+    "Valuation",
+    "Fundraising",
+    "Mergers and Acquisitions",
+    "FP&A"
+  ]
+}
+</script>
+</head>
+<body>
+<div class="noise"></div>
+<div class="aurora"></div>
+<main class="layout">
+<aside class="sidebar">
+<div class="profile-card">
+<div class="photo-wrap">
+<img
+          class="photo"
+          src="profile.jpg"
+          alt="Abu Haider"
+          width="360"
+          height="306"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
+</div>
+<div class="status"><span class="dot"></span><span class="status-rotator"><span class="status-text" id="statusText">Available for Full-Time</span></span></div>
+<h2>Abu Haider</h2>
+<p>
+          Strategic Finance<br/>
+          Investment Banking • Financial Modeling<br/>
+          Valuation • M&amp;A
+        </p>
+<div class="socials">
+<a class="icon" href="https://www.linkedin.com/in/abuhaider/" target="_blank" rel="noopener" data-label="LinkedIn">in</a>
+<button class="icon" type="button" id="emailIcon" data-label="Email">@</button>
+<a class="icon" href="#services" data-label="Services" aria-label="Services">
+  <svg class="services-svg" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 3.2l1.05 2.05c.35.1.7.24 1.02.42l2.18-.7 1.78 1.78-.7 2.18c.18.32.32.67.42 1.02L19.8 11v2l-2.05 1.05c-.1.35-.24.7-.42 1.02l.7 2.18-1.78 1.78-2.18-.7c-.32.18-.67.32-1.02.42L12 20.8l-1.05-2.05c-.35-.1-.7-.24-1.02-.42l-2.18.7-1.78-1.78.7-2.18a5.82 5.82 0 0 1-.42-1.02L4.2 13v-2l2.05-1.05c.1-.35.24-.7.42-1.02l-.7-2.18 1.78-1.78 2.18.7c.32-.18.67-.32 1.02-.42L12 3.2Z"/>
+    <circle cx="12" cy="12" r="3.15"/>
+  </svg>
+</a>
+<a class="icon" href="#portfolio" data-label="Portfolio" aria-label="Portfolio">
+  <svg class="portfolio-svg" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M4.2 9.3h15.6a1.9 1.9 0 0 1 1.9 1.9v6.4a1.9 1.9 0 0 1-1.9 1.9H4.2a1.9 1.9 0 0 1-1.9-1.9v-6.4a1.9 1.9 0 0 1 1.9-1.9Z"/>
+    <path d="M7.3 9.3V6.8c0-1 .8-1.8 1.8-1.8h5.8c1 0 1.8.8 1.8 1.8v2.5"/>
+    <path d="M8.2 14.6h.01"/>
+    <path d="M11.2 13.2h5.8"/>
+    <path d="M11.2 16.1h4.3"/>
+    <path d="M6.6 12.9a1.55 1.55 0 1 0 3.1 0 1.55 1.55 0 0 0-3.1 0Z"/>
+    <path d="M5.6 17.4c.55-1.15 1.43-1.74 2.55-1.74 1.13 0 2 .59 2.56 1.74"/>
+  </svg>
+</a>
+</div>
+<div class="side-buttons">
+<a class="btn green" href="https://drive.google.com/file/d/1iy4uHeV2G1Qhw6IbUya6dBbl5zAdj7ZM/view?usp=sharing" rel="noopener" target="_blank">↗ Resume</a>
+<a class="btn dark" href="#contact">✦ Contact</a>
+</div>
+</div>
+</aside>
+<section class="main">
+<section class="hero reveal" id="home">
+<div class="eyebrow">Strategic Finance | Investment Banking</div>
+<h1>
+          Hi, I'm Abu Haider.<br/>
+<span class="typing-line">
+<span class="green-text" id="typed">Strategic Finance Professional</span><span class="cursor"></span>
+</span>
+</h1>
+<p class="hero-copy">
+          I build investor-ready financial models, valuations, and strategic finance solutions that help businesses raise capital, evaluate opportunities, and make confident financial decisions.
+        </p>
+<div class="stats">
+<div class="stat"><strong data-count="250" data-suffix="+">0</strong><span>Financial Models Delivered</span></div>
+<div class="stat"><strong data-count="100" data-prefix="$" data-suffix="M+">0</strong><span>Fundraising Supported</span></div>
+<div class="stat"><strong data-count="150" data-suffix="+">0</strong><span>Businesses &amp; Founders Served</span></div>
+<div class="stat"><strong data-count="20" data-suffix="+">0</strong><span>Industries Covered</span></div>
+</div>
+</section>
+<section class="reveal" id="about">
+<div class="section-head">
+<div class="label">About</div>
+<h2 class="section-title">Turning Financial Complexity into Strategic Clarity</h2>
+<p class="section-copy">
+            I specialize in strategic finance, investment banking, financial modeling, valuation, FP&amp;A, fundraising, and M&amp;A analysis. My work focuses on transforming complex financial data into clear, structured, and investor-ready solutions that support informed business decisions.
+          </p>
+<p class="section-copy about-copy-second">
+            Whether evaluating investments, raising capital, planning for growth, or improving financial performance, I build analytical frameworks that help founders, investors, and businesses make decisions with confidence.
+          </p>
+</div>
+</section>
+<section class="reveal" id="services">
+<div class="section-head">
+<div class="label">What I Do</div>
+<h2 class="section-title">Finance work built for decisions, not just spreadsheets.</h2>
+<p class="section-copy">
+            I partner with founders, investors, startups, SMEs, and advisory teams to deliver financial models, valuations, dashboards, and strategic finance solutions that support investment decisions, capital raising, business planning, and long-term growth.
+          </p>
+</div>
+<div class="services">
+<div class="service">
+<div class="num">01</div>
+<h3>Financial Modeling</h3>
+<p>Integrated models, revenue drivers, cost structures, cash flows, debt schedules, scenarios and sensitivity analysis.</p>
+</div>
+<div class="service">
+<div class="num">02</div>
+<h3>Valuation</h3>
+<p>DCF, trading comparables, transaction comparables, startup valuation, real estate valuation and investment-return analysis.</p>
+</div>
+<div class="service">
+<div class="num">03</div>
+<h3>Fundraising &amp; Capital Raising</h3>
+<p>Investor-ready projections, fundraising models, pitch deck financials, valuation support and capital raise readiness.</p>
+</div>
+<div class="service">
+<div class="num">04</div>
+<h3>Mergers &amp; Acquisitions</h3>
+<p>Acquisition models, pro forma analysis, deal assumptions, transaction scenarios, diligence support and investment memos.</p>
+</div>
+<div class="service">
+<div class="num">05</div>
+<h3>FP&amp;A &amp; Dashboards</h3>
+<p>Budgeting, forecasting, variance analysis, KPI dashboards, management reporting and board-ready performance views.</p>
+</div>
+<div class="service">
+<div class="num">06</div>
+<h3>Strategic Finance</h3>
+<p>Business planning, capital allocation, market analysis, commercial analysis and financial recommendations for growth decisions.</p>
+</div>
+</div>
+</section>
+<section class="reveal" id="portfolio">
+<div class="section-head">
+<div class="label">Selected Work</div>
+<h2 class="section-title">Financial Modeling Portfolio</h2>
+<p class="portfolio-section-note">Sanitized financial models shared for demonstration purposes.</p>
+</div>
+<div class="model-category" data-category-index="0">
+<div class="category-label">Investment Banking &amp; Valuation Models</div>
+<div class="portfolio-grid">
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Full-Stack Startup Financial &amp; Valuation Model</h3>
+<div class="model-tags">Startup <span class="tag-sep">•</span> Valuation <span class="tag-sep">•</span> Fundraising</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Integrated startup model covering projections, valuation, fundraising logic and investor-ready outputs.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1IAltkWFTQtBA4hMOT7zpCLYqy65EHdIqt7-6f_-Vz_8/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1nvUgdLnWiQDOxq67hBG7tCWKeOoextYwlL-x-iLP4AM/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">M&amp;A Model</h3>
+<div class="model-tags">M&amp;A <span class="tag-sep">•</span> Transactions <span class="tag-sep">•</span> Deal Analysis</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Transaction model covering acquisition assumptions, pro forma analysis, deal scenarios and valuation impact.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1H4y1PqQZvi0echarwwkshr5uokXlf0nlv0Nzww-g76Y/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1VVg-vsOxyE7zsuMI9bEX10iAhzTnUKpmDmEJHngTa8Q/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">LBO Model</h3>
+<div class="model-tags">Private Equity <span class="tag-sep">•</span> Leverage <span class="tag-sep">•</span> Returns</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Leveraged buyout model analyzing debt structure, operating performance, exit valuation and investor returns.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1dcnk_ERy4i7y_iREaPRTZyp3y1jGQYBrcOVs2cQHplw/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1SKh8he03eWxJif1WagM2Ppccu4SRPaPnSDlYziyiEpU/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Advanced DCF Valuation Model</h3>
+<div class="model-tags">DCF <span class="tag-sep">•</span> Valuation <span class="tag-sep">•</span> Public Markets</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Detailed DCF model with forecast drivers, free cash flow analysis, terminal value and sensitivity outputs.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1bYCcKfo-AU9jpRcN8D5vH0hurZZIfu8sXAXIKyH_7DM/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1jd7_140Q1eeJ2v8JvYcffuqKl2Fys02u/edit?usp=sharing&amp;ouid=102392473121778961081&amp;rtpof=true&amp;sd=true" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Public Company Valuation Model</h3>
+<div class="model-tags">Equity Research <span class="tag-sep">•</span> DCF <span class="tag-sep">•</span> Multiples</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Public company valuation model combining financial statements, forecasting, DCF and comparable company analysis.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1iL3j-rxf3nV2FjMiXplsGrFYC6m54Xk9LF6tOwjFCfs/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1jqxwlTwsv2Wb_iGO_uT5jQGJlFIS1ixJG4VVeNZI058/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Reporting Dashboard</h3>
+<div class="model-tags">Dashboard <span class="tag-sep">•</span> KPIs <span class="tag-sep">•</span> Management Reporting</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Executive reporting dashboard designed to track financial performance, KPIs and decision-ready insights.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1ZUoQOx_162oC-066A5YYexsAdhNyZ6CTelWFItwFZdg/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1-ap7CKDbUb2lI4NMfBX_vF4T1LwfAYurLKzt4wPj2Fg/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+</div>
+</div>
+<div class="model-category hidden-category" data-category-index="1">
+<div class="category-label">Startup, Fundraising &amp; Ownership Models</div>
+<div class="portfolio-grid">
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Simple Cap Table</h3>
+<div class="model-tags">Cap Table <span class="tag-sep">•</span> Ownership <span class="tag-sep">•</span> Startups</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Clean capitalization table showing founder ownership, investor stakes, dilution and post-money structure.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1D2yJ8krlpv4oIm1z6JVJr3y1RQulVcm24oionAoinog/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/18nO4rs0rqnL17URJifAf5784ariYmrPTrU7-i0rZLNk/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Cap Table with Convertible Notes &amp; SAFEs</h3>
+<div class="model-tags">SAFEs <span class="tag-sep">•</span> Notes <span class="tag-sep">•</span> Dilution</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Advanced cap table model capturing convertible notes, SAFEs, valuation caps, discounts and ownership dilution.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1nO-OX8hj8dPQuwwdaKHLQSBXxC8xMoSzBMO3mIwWepw/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1ogV_LlisPgCn0QqP1ZpFfLA6uiEF-QXlfgS3vJmfWL8/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Equity Redistribution &amp; Ownership Model</h3>
+<div class="model-tags">Equity <span class="tag-sep">•</span> Ownership <span class="tag-sep">•</span> Restructuring</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Ownership redistribution model for analyzing revised shareholding, investor allocation and equity restructuring.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1yn1EA9WoZhEHFBaB8KgY0UlrJ6qLkQemCNWCdFuooOE/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1OUxOSsFGDCvNrfxXFv0PzQUm2Acd8u6n8K5BQeRrFmQ/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Simple Cash-Burn Model</h3>
+<div class="model-tags">Cash Burn <span class="tag-sep">•</span> Runway <span class="tag-sep">•</span> Startups</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Startup cash-burn model estimating monthly burn, runway, funding needs and operating cash visibility.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1I7wpj31E9Ji0IJ4sDn6eri4yAvwPN3zY9s5Cbrn1vOU/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1O8_aO8yjv6FrXRChAfnJMFhq8_HCp83IuJDT-EeXwcU/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+</div>
+</div>
+<div class="model-category hidden-category" data-category-index="2">
+<div class="category-label">CFO &amp; Financial Planning Models</div>
+<div class="portfolio-grid">
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">CFO Tracker</h3>
+<div class="model-tags">CFO Tools <span class="tag-sep">•</span> Cash Flow <span class="tag-sep">•</span> Planning</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Finance tracker designed for monitoring cash flow, operating metrics, financial actions and management priorities.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1tkcOBiNoMOGjinsLdxnqkYLdYQks7esjJr_Xjs6msQ4/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1Kw1tZL11e2rnYpRNP7e0rwGR3ah-fIx4ZDi86ads8bk/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Multi-Year Break-Even Model</h3>
+<div class="model-tags">Break-Even <span class="tag-sep">•</span> Forecasting <span class="tag-sep">•</span> Planning</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Multi-year planning model showing revenue targets, cost structure and break-even timing under different scenarios.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1gAF67kdZEBr572UdwhnC3zFzXMnel4PF8jGjy12iQY0/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1O279cdLxqFSHYJaptNbyP63_esEuxqBAXIQaV9XONH8/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+</div>
+</div>
+<div class="model-category hidden-category" data-category-index="3">
+<div class="category-label">Real Estate &amp; Custom Financial Models</div>
+<div class="portfolio-grid">
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Commercial Real Estate Model</h3>
+<div class="model-tags">Real Estate <span class="tag-sep">•</span> NOI <span class="tag-sep">•</span> Investment Returns</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Commercial real estate model analyzing rental income, operating expenses, NOI, debt and investment returns.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1EhZ7i_BP_IkFnMZDiXrBDn38VsF-T4Hh1K3_NKENOm0/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/10M062Z1tgrOAsw1DGBqY13dAlpG582wtMZkHMZ8obO4/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Multi-Family Real Estate Model</h3>
+<div class="model-tags">Multi-Family <span class="tag-sep">•</span> Cash Flow <span class="tag-sep">•</span> IRR</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Multi-family investment model covering occupancy, rental income, expenses, financing and return metrics.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1afCNPbN6uijRIMdbGFYOMRBvN8Kr6_qNsqnF_PlgNuE/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1HatxnkScXhJ0fnxSFzEahN7BiEJzUEmbbID6V-718SM/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Short-Term Lending Financial Model</h3>
+<div class="model-tags">Lending <span class="tag-sep">•</span> Credit <span class="tag-sep">•</span> Cash Flow</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Short-term lending model analyzing loan economics, repayment schedules, interest income and portfolio cash flows.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1Hq6KsvDbwyzG70yu7s-UrZewClfPYEdiW-QeiuNr67s/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1q9Vx48p6FjUoTJQ2YqOvkbhk1qaZj9jSl1RjcOZ45OU/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+<article class="model-card">
+<div class="model-top">
+<h3 class="model-title">Retirement Model Template</h3>
+<div class="model-tags">Personal Finance <span class="tag-sep">•</span> Planning <span class="tag-sep">•</span> Wealth</div>
+</div>
+<div class="model-bottom">
+<p class="model-desc">Retirement planning model projecting savings, expenses, investment growth and long-term financial security.</p>
+<div class="model-actions"><a class="btn model-overview" href="https://docs.google.com/document/d/1SQ_2N2Ieisjrw4o-jG4AG6UrMICMrd5DBaCG6VuhFyk/edit?usp=sharing" rel="noopener" target="_blank">Overview</a><a class="btn model-preview" href="https://docs.google.com/spreadsheets/d/1mnLEzjXFWdzzUKrzDer_oaUhuuX8mrS_tttuxnGp-0U/edit?usp=sharing" rel="noopener" target="_blank">View Model</a></div>
+</div>
+</article>
+</div>
+</div>
+<div class="load-more-wrap">
+<button class="btn load-more-btn" id="loadMoreModels" type="button">Load More Models</button>
+</div>
+</section>
+<section class="reveal" id="industries">
+<div class="section-head">
+<div class="label">Industry Coverage</div>
+<h2 class="section-title">Experience Across Diverse Industries</h2>
+<p class="section-copy">
+            Financial models and strategic finance solutions developed across startups, operating businesses, investment firms, and asset-intensive industries.
+          </p>
+</div>
+<div class="chips">
+<span class="chip">Technology</span>
+<span class="chip">SaaS</span>
+<span class="chip">FinTech</span>
+<span class="chip">Banking</span>
+<span class="chip">Asset Management</span>
+<span class="chip">Healthcare</span>
+<span class="chip">Consumer</span>
+<span class="chip">Manufacturing</span>
+<span class="chip">Real Estate</span>
+<span class="chip">Renewable Energy</span>
+<span class="chip">Hospitality</span>
+<span class="chip">Services</span>
+<span class="chip">Public Equity</span>
+<span class="chip">Private Equity</span>
+<span class="chip">Early-Stage Startups</span>
+</div>
+</section>
+<section class="reveal" id="process">
+<div class="section-head">
+<div class="label">How I Work</div>
+<h2 class="section-title">A structured process from business problem to investor-ready output.</h2>
+</div>
+<div class="process">
+<div class="step">
+<div class="step-number">01</div>
+<div>
+<h3>Understand the decision</h3>
+<p>Clarify the business objective, investor requirement, fundraising need, transaction question or internal planning problem.</p>
+</div>
+</div>
+<div class="step">
+<div class="step-number">02</div>
+<div>
+<h3>Structure the drivers</h3>
+<p>Translate the business model into assumptions, revenue drivers, cost logic, capital requirements and operating metrics.</p>
+</div>
+</div>
+<div class="step">
+<div class="step-number">03</div>
+<div>
+<h3>Build and stress-test</h3>
+<p>Develop the model, valuation, dashboard or materials with scenarios, sensitivities and clean audit-friendly structure.</p>
+</div>
+</div>
+<div class="step">
+<div class="step-number">04</div>
+<div>
+<h3>Deliver decision-ready insights</h3>
+<p>Package the output into clear recommendations, visuals, and investor-ready analysis that stakeholders can use with confidence.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="reveal" id="credentials">
+<div class="section-head">
+<div class="label">Credentials</div>
+<h2 class="section-title">Academic Excellence. Practical Execution.</h2>
+<p class="section-copy">
+            A strong academic foundation complemented by practical experience across financial modeling, valuation, strategic finance, and investment analysis.
+          </p>
+</div>
+<div class="cred-grid">
+<div class="cred">
+<h3>Financial Risk Manager (FRM)</h3>
+</div>
+<div class="cred">
+<h3>CFA&reg; Program &ndash; Level II Passed</h3>
+</div>
+<div class="cred">
+<h3>Master's in Economics</h3>
+</div>
+</div>
+</section>
+<section class="reveal" id="contact">
+<div class="section-head">
+<div class="label">Contact</div>
+<h2 class="section-title">Need investor-ready finance work?</h2>
+<p class="section-copy">
+            Reach out for financial modeling, valuation, fundraising, M&amp;A analysis, FP&amp;A, or strategic finance support.
+          </p>
+</div>
+<div class="contact-wrap">
+<div>
+<div class="contact-card">
+<span>Email</span>
+<strong>abuhaider27@gmail.com</strong>
+</div>
+<div class="contact-card">
+<span>LinkedIn</span>
+<strong>linkedin.com/in/abuhaider</strong>
+</div>
+</div>
+<form id="contactForm">
+<input id="name" name="name" placeholder="Full Name" required=""/>
+<input id="email" name="email" placeholder="Email" required="" type="email"/>
+<input id="project_type" name="project_type" placeholder="Company / Project Type"/>
+<textarea id="message" name="message" placeholder="Tell me what you need: model, valuation, fundraising support, M&amp;A analysis, FP&amp;A dashboard, or investor materials." required=""></textarea>
+<button class="btn green" id="sendButton" type="submit">Send Message</button>
+<div class="form-status" id="formStatus" aria-live="polite"></div>
+</form>
+</div>
+</section>
+<footer>
+<div class="footer-inner">
+<div class="footer-name">Abu Haider</div>
+<div class="footer-line">Strategic Finance • Investment Banking • Financial Modeling</div>
+<div class="footer-links">
+<a href="https://www.linkedin.com/in/abuhaider/" rel="noopener" target="_blank">LinkedIn</a>
+<button type="button" id="footerEmail">Email</button>
+</div>
+<div class="copyright">© 2026 Abu Haider</div>
+</div>
+</footer>
+</section>
+</main>
+
+<div class="email-modal" id="emailModal" aria-hidden="true">
+  <div class="email-box" role="dialog" aria-modal="true" aria-labelledby="emailModalTitle">
+    <h3 id="emailModalTitle">Contact Email</h3>
+    <div class="email-address" id="emailAddress">
+      <span id="emailValue">abuhaider27@gmail.com</span>
+      <button class="copy-icon" id="copyEmail" type="button" aria-label="Copy email address">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="9" y="9" width="10" height="10" rx="2"></rect>
+          <path d="M5 15V7a2 2 0 0 1 2-2h8"></path>
+        </svg>
+      </button>
+    </div>
+    <button class="email-close" id="emailClose" type="button">Close</button>
+  </div>
+</div>
+
+<button class="scroll-top" id="scrollTop" type="button" aria-label="Scroll to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 19V5"/>
+    <path d="M6 11l6-6 6 6"/>
+  </svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+    if(window.emailjs){
+      emailjs.init("o2IB6csRtO__QPUFF");
+    }
+
+    const contactEmail = "abuhaider27@gmail.com";
+    const emailModal = document.getElementById("emailModal");
+    const emailIcon = document.getElementById("emailIcon");
+    const footerEmail = document.getElementById("footerEmail");
+    const emailClose = document.getElementById("emailClose");
+    const copyEmail = document.getElementById("copyEmail");
+
+    function openEmailModal(){
+      emailModal.classList.add("open");
+      emailModal.setAttribute("aria-hidden", "false");
+    }
+
+    const copyIconMarkup = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="10" height="10" rx="2"></rect><path d="M5 15V7a2 2 0 0 1 2-2h8"></path></svg>';
+    const checkIconMarkup = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>';
+
+    function resetCopyButton(){
+      if(!copyEmail) return;
+      copyEmail.classList.remove("copied");
+      copyEmail.innerHTML = copyIconMarkup;
+      copyEmail.setAttribute("aria-label", "Copy email address");
+    }
+
+    function closeEmailModal(){
+      emailModal.classList.remove("open");
+      emailModal.setAttribute("aria-hidden", "true");
+      resetCopyButton();
+    }
+
+    async function copyText(value){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        try{
+          await navigator.clipboard.writeText(value);
+          return true;
+        }catch(error){
+          // Continue to fallback for local files, older browsers, or blocked clipboard permissions.
+        }
+      }
+
+      const textarea = document.createElement("textarea");
+      textarea.value = value;
+      textarea.setAttribute("readonly", "");
+      textarea.style.position = "fixed";
+      textarea.style.top = "0";
+      textarea.style.left = "0";
+      textarea.style.width = "1px";
+      textarea.style.height = "1px";
+      textarea.style.opacity = "0";
+      textarea.style.pointerEvents = "none";
+      document.body.appendChild(textarea);
+      textarea.focus({preventScroll:true});
+      textarea.select();
+      textarea.setSelectionRange(0, textarea.value.length);
+
+      let successful = false;
+      try{
+        successful = document.execCommand("copy");
+      }catch(error){
+        successful = false;
+      }
+      document.body.removeChild(textarea);
+
+      if(successful) return true;
+
+      const emailValue = document.getElementById("emailValue");
+      if(emailValue && window.getSelection && document.createRange){
+        const range = document.createRange();
+        range.selectNodeContents(emailValue);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        try{
+          successful = document.execCommand("copy");
+        }catch(error){
+          successful = false;
+        }
+        selection.removeAllRanges();
+      }
+
+      return successful;
+    }
+
+    if(emailIcon) emailIcon.addEventListener("click", openEmailModal);
+    if(footerEmail) footerEmail.addEventListener("click", openEmailModal);
+    if(emailClose) emailClose.addEventListener("click", closeEmailModal);
+    if(emailModal){
+      emailModal.addEventListener("click", event => {
+        if(event.target === emailModal) closeEmailModal();
+      });
+    }
+
+    if(copyEmail){
+      copyEmail.addEventListener("click", async () => {
+        try{
+          const copied = await copyText(contactEmail);
+          if(!copied) throw new Error("Copy failed");
+          copyEmail.classList.add("copied");
+          copyEmail.innerHTML = checkIconMarkup;
+          copyEmail.setAttribute("aria-label", "Email copied");
+        }catch(error){
+          const emailValue = document.getElementById("emailValue");
+          if(emailValue && window.getSelection && document.createRange){
+            const range = document.createRange();
+            range.selectNodeContents(emailValue);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+          }
+          copyEmail.setAttribute("aria-label", "Copy failed; email selected for manual copy");
+        }
+        setTimeout(resetCopyButton, 1600);
+      });
+    }
+
+    const contactForm = document.getElementById("contactForm");
+    const sendButton = document.getElementById("sendButton");
+    const formStatus = document.getElementById("formStatus");
+
+    /* ---------- V24: Sequential Enter Navigation Fix ---------- */
+    const contactFields = [
+      document.getElementById("name"),
+      document.getElementById("email"),
+      document.getElementById("project_type"),
+      document.getElementById("message")
+    ].filter(Boolean);
+
+    contactFields.forEach((field, index) => {
+      field.addEventListener("keydown", event => {
+        if(event.key !== "Enter") return;
+
+        if(field.tagName.toLowerCase() === "textarea"){
+          if(event.ctrlKey || event.metaKey){
+            event.preventDefault();
+            contactForm.requestSubmit();
+          }
+          return;
+        }
+
+        event.preventDefault();
+        const nextField = contactFields[index + 1];
+
+        if(nextField){
+          nextField.focus();
+        }else{
+          contactForm.requestSubmit();
+        }
+      });
+    });
+
+    if(contactForm){
+      contactForm.addEventListener("submit", function(event){
+        event.preventDefault();
+
+        sendButton.disabled = true;
+        sendButton.textContent = "Sending...";
+        formStatus.textContent = "";
+        formStatus.className = "form-status";
+
+        if(!window.emailjs){
+          formStatus.textContent = "Contact form is temporarily unavailable. Please email me directly at " + contactEmail + ".";
+          formStatus.classList.add("error");
+          sendButton.disabled = false;
+          sendButton.textContent = "Send Message";
+          return;
+        }
+
+        emailjs.send("service_gs322dc", "template_7i35gsm", {
+          name: document.getElementById("name").value,
+          email: document.getElementById("email").value,
+          project_type: document.getElementById("project_type").value || "Website Inquiry",
+          message: document.getElementById("message").value
+        }).then(() => {
+          formStatus.textContent = "Message sent successfully. I will get back to you soon.";
+          formStatus.classList.add("success");
+          contactForm.reset();
+          sendButton.textContent = "✓ Message Sent";
+
+          setTimeout(() => {
+            sendButton.disabled = false;
+            sendButton.textContent = "Send Message";
+          }, 2200);
+        }).catch(() => {
+          formStatus.textContent = "Something went wrong. Please email me directly at " + contactEmail + ".";
+          formStatus.classList.add("error");
+          sendButton.disabled = false;
+          sendButton.textContent = "Send Message";
+        });
+      });
+    }
+
+    const scrollTopButton = document.getElementById("scrollTop");
+    if(scrollTopButton){
+      window.addEventListener("scroll", () => {
+        if(window.scrollY > 460){
+          scrollTopButton.classList.add("visible");
+        }else{
+          scrollTopButton.classList.remove("visible");
+        }
+      });
+
+      scrollTopButton.addEventListener("click", () => {
+        window.scrollTo({top:0, behavior:"smooth"});
+      });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", event => {
+        const targetId = anchor.getAttribute("href");
+        if(!targetId || targetId === "#") return;
+        const target = document.querySelector(targetId);
+        if(!target) return;
+        event.preventDefault();
+        target.scrollIntoView({behavior:"smooth", block:"start"});
+      });
+    });
+
+
+    const statusText = document.getElementById("statusText");
+    const statusMessages = [
+      "Available for Full-Time",
+      "Available for Advisory Engagements"
+    ];
+    let statusIndex = 0;
+
+    if(statusText){
+      setInterval(() => {
+        statusText.classList.add("flip-out");
+
+        setTimeout(() => {
+          statusIndex = (statusIndex + 1) % statusMessages.length;
+          statusText.textContent = statusMessages[statusIndex];
+          statusText.classList.remove("flip-out");
+          statusText.classList.add("flip-in");
+
+          setTimeout(() => {
+            statusText.classList.remove("flip-in");
+          }, 440);
+        }, 340);
+      }, 4000);
+    }
+
+    const roles = [
+      "Strategic Finance Professional",
+      "Investment Banking Analyst",
+      "Valuation Specialist",
+      "Financial Modeling Expert",
+      "FP&A Consultant",
+      "Corporate Finance Professional",
+      "M&A Analyst",
+      "Strategic Finance Consultant"
+    ];
+
+    const typed = document.getElementById("typed");
+    let roleIndex = 0;
+    let charIndex = 0;
+    let deleting = false;
+
+    function typeLoop(){
+      const word = roles[roleIndex];
+      typed.textContent = word.slice(0, charIndex);
+
+      if(!deleting && charIndex < word.length){
+        charIndex++;
+        setTimeout(typeLoop, 58);
+        return;
+      }
+
+      if(!deleting && charIndex === word.length){
+        deleting = true;
+        setTimeout(typeLoop, 1250);
+        return;
+      }
+
+      if(deleting && charIndex > 0){
+        charIndex--;
+        setTimeout(typeLoop, 34);
+        return;
+      }
+
+      deleting = false;
+      roleIndex = (roleIndex + 1) % roles.length;
+      setTimeout(typeLoop, 240);
+    }
+
+    typeLoop();
+
+    const loadMoreModels = document.getElementById("loadMoreModels");
+    const hiddenCategories = Array.from(document.querySelectorAll(".model-category.hidden-category"));
+    let visibleCategoryIndex = 0;
+
+    if(loadMoreModels){
+      loadMoreModels.addEventListener("click", () => {
+        const nextCategory = hiddenCategories[visibleCategoryIndex];
+        if(!nextCategory) return;
+
+        nextCategory.classList.remove("hidden-category");
+        nextCategory.classList.add("visible");
+        nextCategory.querySelectorAll(".model-card").forEach(card => {
+          card.classList.add("visible");
+        });
+        visibleCategoryIndex++;
+
+        const categoryTop = nextCategory.getBoundingClientRect().top + window.pageYOffset;
+        const offset = window.innerWidth <= 680 ? 72 : 92;
+        window.scrollTo({
+          top: Math.max(categoryTop - offset, 0),
+          behavior: "smooth"
+        });
+
+        if(visibleCategoryIndex >= hiddenCategories.length){
+          loadMoreModels.textContent = "All Models Loaded";
+          loadMoreModels.classList.add("hidden");
+        }
+      });
+    }
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold:.08, rootMargin:"0px 0px -4% 0px"});
+
+    document.querySelectorAll(".reveal,.service,.model-card,.step,.cred,.chip,.stat").forEach((el, index) => {
+      el.classList.add("reveal");
+      el.style.transitionDelay = Math.min((index % 6) * 45, 225) + "ms";
+      observer.observe(el);
+    });
+
+    let countersStarted = false;
+    const statObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting && !countersStarted){
+          countersStarted = true;
+          animateCounters();
+        }
+      });
+    }, {threshold:.25});
+
+    const statsBlock = document.querySelector(".stats");
+    if(statsBlock) statObserver.observe(statsBlock);
+
+    function animateCounters(){
+      document.querySelectorAll(".stat strong").forEach(el => {
+        const target = Number(el.dataset.count || 0);
+        const prefix = el.dataset.prefix || "";
+        const suffix = el.dataset.suffix || "";
+        const duration = 1200;
+        const start = performance.now();
+
+        function update(now){
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const value = Math.round(target * eased);
+          el.textContent = prefix + value + suffix;
+          if(progress < 1) requestAnimationFrame(update);
+        }
+
+        requestAnimationFrame(update);
+      });
+    }
+  </script>
+</body>
+</html>
